@@ -20,12 +20,6 @@
   ],
   "experience": [
     {
-      "period": "2023 – 2025",
-      "role": "Open-Source Linux Contributor",
-      "org": "Ubuntu LoCo Team",
-      "note": "Resolved system-level bugs and hardware compatibility issues; contributed patches and documentation across Ubuntu releases. (Remote)"
-    },
-    {
       "period": "Summer 2024",
       "role": "Open-Source Contributor — Sound Scape Repository",
       "org": "GirlScript Summer of Code",

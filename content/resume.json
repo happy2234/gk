@@ -2,15 +2,6 @@
   "summary": "M.Tech (AI & ML) student applying machine learning to environmental forecasting, with a focus on calibrated, leakage-free evaluation.",
   "experience": [
     {
-      "role": "Open-Source Linux Contributor",
-      "org": "Ubuntu LoCo Team",
-      "period": "2023 – 2025",
-      "points": [
-        "Resolved system-level bugs and hardware compatibility issues across Ubuntu releases.",
-        "Contributed patches and documentation; coordinated with upstream maintainers."
-      ]
-    },
-    {
       "role": "Open-Source Contributor — Sound Scape Repository",
       "org": "GirlScript Summer of Code",
       "period": "Summer 2024",
@@ -119,12 +110,6 @@
     }
   ],
   "openSource": [
-    {
-      "role": "Open-Source Linux Contributor",
-      "org": "Ubuntu LoCo Team",
-      "period": "2023 – 2025",
-      "description": "Resolved system-level bugs and hardware compatibility issues; contributed patches and documentation across Ubuntu releases. (Remote)"
-    },
     {
       "role": "Open-Source Contributor — Sound Scape Repository",
       "org": "GirlScript Summer of Code",
