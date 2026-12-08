@@ -66,6 +66,8 @@ export interface SocialLink {
 export interface SiteConfig {
   name: string;
   tagline: string;
+  affiliation?: string;
+  status?: string;
   location: string;
   phone: string;
   email: string;
@@ -132,6 +134,11 @@ export interface Research {
   interests: ResearchInterest[];
 }
 
+export interface NewsItem {
+  date: string;
+  text: string;
+}
+
 // ─── Content readers ─────────────────────────────────────────────────────────
 
 const contentDir = path.join(process.cwd(), "content");
@@ -192,13 +199,6 @@ export function getBlogPostBySlug(slug: string): BlogPost | undefined {
 }
 
 // Currently
-export function getCurrently(): Currently {
-  const filePath = path.join(contentDir, "currently.json");
-  if (!fs.existsSync(filePath)) {
-    return { items: [], updatedAt: new Date().toISOString() };
-  }
-  return parseJsonFile<Currently>(filePath);
-}
 
 // Site config (social links, name, contact info)
 export function getSiteConfig(): SiteConfig {
@@ -218,4 +218,8 @@ export function getAbout(): About {
 // Research (statement, interests)
 export function getResearch(): Research {
   return parseJsonFile<Research>(path.join(contentDir, "research.json"));
+}
+
+export function getNews(): NewsItem[] {
+  return parseJsonFile<{ items: NewsItem[] }>(path.join(contentDir, "news.json")).items;
 }

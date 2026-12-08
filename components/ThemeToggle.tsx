@@ -2,41 +2,25 @@
 
 import { useTheme } from "next-themes";
 import { Moon, Sun } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
+
+const noop = () => () => {};
 
 export default function ThemeToggle() {
-  const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
+  const { resolvedTheme, setTheme } = useTheme();
+  const mounted = useSyncExternalStore(noop, () => true, () => false);
 
-  // Avoid hydration mismatch by waiting for mount
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  if (!mounted) {
-    return (
-      <button
-        type="button"
-        className="w-9 h-9 rounded-md flex items-center justify-center text-gray-400"
-        aria-label="Toggle theme"
-      >
-        <span className="w-5 h-5" />
-      </button>
-    );
-  }
-
+  const dark = mounted && resolvedTheme === "dark";
   return (
     <button
       type="button"
-      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="w-9 h-9 rounded-md flex items-center justify-center text-gray-500 hover:text-gray-900 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-gray-100 dark:hover:bg-gray-800 transition-colors"
-      aria-label="Toggle theme"
+      onClick={() => setTheme(dark ? "light" : "dark")}
+      className="inline-flex items-center gap-2 text-[13px] bg-transparent border-0 p-0 cursor-pointer"
+      style={{ color: "var(--muted)" }}
+      aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
     >
-      {theme === "dark" ? (
-        <Sun className="w-4 h-4" />
-      ) : (
-        <Moon className="w-4 h-4" />
-      )}
+      {mounted ? dark ? <Sun size={15} /> : <Moon size={15} /> : <span className="w-[15px] h-[15px]" />}
+      <span className="hidden lg:inline">{dark ? "Light mode" : "Dark mode"}</span>
     </button>
   );
 }

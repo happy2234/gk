@@ -1,8 +1,8 @@
 {
   "name": "Gaurav Kumar",
-  "tagline": "AI/ML Researcher",
+  "tagline": "M.Tech (AI & ML) · Manav Rachna, Faridabad",
   "location": "Gurugram, Haryana, India",
-  "phone": "+91 96435 54603",
+  "phone": "",
   "email": "gauravjangra1110@gmail.com",
   "socialLinks": [
     {
@@ -40,5 +40,7 @@
       "href": "https://x.com/MyGauravk",
       "external": true
     }
-  ]
+  ],
+  "affiliation": "Manav Rachna International Institute of Research and Studies",
+  "status": "Applying for funded PhD positions"
 }

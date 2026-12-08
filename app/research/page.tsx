@@ -1,77 +1,65 @@
 import type { Metadata } from "next";
-import SectionHeading from "@/components/SectionHeading";
-import CurrentlyCard from "@/components/CurrentlyCard";
-import { getCurrently, getResearch } from "@/lib/content";
+import Link from "next/link";
+import { getProjectBySlug, getResearch } from "@/lib/content";
+import { renderBody } from "@/lib/markdown";
 
 export const metadata: Metadata = {
-  title: "Research — Gaurav Kumar",
-  description:
-    "Research interests and current focus — environmental forecasting, uncertainty and medical imaging.",
+  title: "Research",
+  description: "Research statement and current work: probabilistic forecasting of stubble-smoke transport over Delhi-NCR.",
 };
 
 export default function ResearchPage() {
   const research = getResearch();
-  const currently = getCurrently();
-  const researchItems = currently.items.filter(
-    (i) => i.type === "paper" || i.type === "project"
-  );
+  const thesis = getProjectBySlug("stubble-smoke-forecasting");
 
   return (
-    <div className="max-w-4xl mx-auto px-6 py-16 animate-fade-in">
-      <h1
-        className="text-[2.5rem] font-bold text-gray-900 dark:text-gray-100 leading-tight mb-8"
-        style={{ letterSpacing: "-0.02em" }}
-      >
-        Research
-      </h1>
+    <>
+      <h1 className="text-[2rem] mt-0 mb-6">Research</h1>
 
-      {/* Research Statement */}
-      <section className="mb-14" aria-label="Research statement">
-        <div className="prose max-w-[68ch]">
-          {research.statement.split("\n\n").map((para, i) => (
-            <p key={i}>{para}</p>
-          ))}
-        </div>
+      <section className="prose mb-12">
+        {research.statement.split("\n\n").map((p, i) => (
+          <p key={i}>{p}</p>
+        ))}
       </section>
 
-      {/* Research Interests */}
-      {research.interests.length > 0 && (
-        <section className="mb-14" aria-label="Research interests">
-          <SectionHeading
-            title="Interests"
-            subtitle="Areas I actively read and work in."
-          />
-          <div className="flex flex-col gap-6">
-            {research.interests.map((interest) => (
-              <div key={interest.area} className="flex gap-4">
-                <div
-                  className="w-1 flex-shrink-0 bg-gray-200 dark:bg-gray-800 rounded-full"
-                  aria-hidden="true"
-                />
-                <div>
-                  <h3 className="text-[15px] font-semibold text-gray-900 dark:text-gray-100 mb-1">
-                    {interest.area}
-                  </h3>
-                  <p className="text-[14px] text-gray-500 dark:text-gray-400 leading-relaxed m-0">
-                    {interest.description}
-                  </p>
-                </div>
-              </div>
+      {thesis && (
+        <section aria-labelledby="thesis" className="mb-12">
+          <h2 id="thesis" className="section-title">
+            Current project — M.Tech dissertation
+          </h2>
+          <p className="m-0 mb-1 font-medium" style={{ color: "var(--ink)" }}>
+            {thesis.title}
+          </p>
+          <p className="m-0 mb-5 text-[14.5px] muted">Supervisor: Dr. Kushagra Agrawal · Manav Rachna, 2025–present</p>
+          {thesis.body && <div className="prose" dangerouslySetInnerHTML={{ __html: renderBody(thesis.body) }} />}
+          <p className="mt-2 mb-0 flex flex-wrap gap-2">
+            {thesis.tags.map((t) => (
+              <span key={t} className="tag">
+                {t}
+              </span>
             ))}
-          </div>
+          </p>
         </section>
       )}
 
-      {/* Current Focus from currently.json */}
-      {researchItems.length > 0 && (
-        <section aria-label="Current research focus">
-          <SectionHeading
-            title="Current Focus"
-            subtitle="What I'm actively working on right now."
-          />
-          <CurrentlyCard items={researchItems} updatedAt={currently.updatedAt} />
-        </section>
-      )}
-    </div>
+      <section aria-labelledby="interests">
+        <h2 id="interests" className="section-title">
+          Interests
+        </h2>
+        <dl className="m-0">
+          {research.interests.map((r) => (
+            <div key={r.area} className="mb-4">
+              <dt className="font-medium" style={{ color: "var(--ink)" }}>
+                {r.area}
+              </dt>
+              <dd className="m-0 soft">{r.description}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-6 mb-0 text-[15px]">
+          See also: <Link href="/projects">projects</Link> · <Link href="/publications">publications</Link>
+        </p>
+      </section>
+    </>
   );
 }

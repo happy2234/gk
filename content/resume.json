@@ -1,5 +1,5 @@
 {
-  "summary": "M.Tech (AI & ML) student applying ML to environmental and medical problems: probabilistic forecasting of stubble-smoke transport over Delhi-NCR, and deep learning for prostate cancer detection on MRI. Author of 3 peer-reviewed publications (IEEE, IJRASET) and a CRC Press book chapter on GANs (in press).",
+  "summary": "M.Tech (AI & ML) student applying machine learning to environmental forecasting, with a focus on calibrated, leakage-free evaluation.",
   "experience": [
     {
       "role": "Open-Source Linux Contributor",
@@ -32,18 +32,6 @@
       "org": "Chandigarh University",
       "year": "Aug 2021 – Jun 2025",
       "detail": "CGPA: 7.20/10 · Chandigarh, India"
-    },
-    {
-      "degree": "Class XII (Science)",
-      "org": "Kendriya Vidyalaya No. 1, AFS, Gurgaon",
-      "year": "2021",
-      "detail": "69.2% · First Division · CBSE"
-    },
-    {
-      "degree": "Class X",
-      "org": "Kendriya Vidyalaya No. 1, AFS, Gurgaon",
-      "year": "2018",
-      "detail": "60.2% · First Division · CBSE"
     }
   ],
   "skills": {

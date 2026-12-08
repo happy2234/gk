@@ -1,21 +1,17 @@
 {
-  "statement": "My research focuses on machine learning that can be trusted in real use: forecasts that use only the information available at the time they are made, probabilities that are calibrated, and evaluations free of data leakage.\n\nMy M.Tech dissertation forecasts where and when smoke from crop-residue burning in Punjab and Haryana will reach Delhi-NCR, 6 to 48 hours ahead. It combines NASA FIRMS fire detections, archived GFS weather forecasts and a HYSPLIT dispersion ensemble, and verifies the forecasts against ground stations and satellite CO with proper probabilistic scores against simple baselines. Phase II tests whether ML calibration improves on physics alone.\n\nIn parallel, I am implementing a benchmark of CNN, Vision Transformer and hybrid models for prostate cancer detection on MRI. Longer term, I want to work on probabilistic forecasting and uncertainty quantification for environmental and health applications.",
+  "statement": "I am interested in machine learning that can be trusted when it is used: forecasts that rely only on information available when they are issued, probabilities that are calibrated, and evaluations free of data leakage.\n\nMy M.Tech dissertation forecasts where and when smoke from crop-residue burning in Punjab and Haryana will reach Delhi-NCR, 6 to 48 hours ahead. It combines NASA FIRMS fire detections, archived GFS weather forecasts and a HYSPLIT dispersion ensemble, and verifies the forecasts against ground stations and satellite CO with probabilistic scores and simple baselines. Phase II tests whether machine-learning calibration improves on the physics-based ensemble.\n\nLonger term, I want to work on probabilistic forecasting and uncertainty quantification for environmental and health applications.",
   "interests": [
     {
-      "area": "Environmental & Atmospheric ML",
+      "area": "Environmental & atmospheric ML",
       "description": "Forecasting smoke and air-quality impacts by combining satellite data, numerical weather forecasts and dispersion models with machine learning."
     },
     {
-      "area": "Forecast Verification & Uncertainty",
+      "area": "Forecast verification & uncertainty",
       "description": "Calibrated probabilistic forecasts, conformal prediction and honest verification: reliability diagrams, Brier and fractions skill scores, and strong baselines."
     },
     {
-      "area": "Medical Imaging",
-      "description": "Comparing CNN, Vision Transformer and hybrid architectures for cancer detection on MRI, with reproducible training pipelines."
-    },
-    {
-      "area": "Reproducible & Efficient ML",
-      "description": "Leakage-free evaluation, explainability with SHAP, and parameter-efficient fine-tuning of large language models (LoRA)."
+      "area": "Reproducible & efficient ML",
+      "description": "Leakage-free evaluation, explainability with SHAP, and parameter-efficient fine-tuning of large language models."
     }
   ]
 }

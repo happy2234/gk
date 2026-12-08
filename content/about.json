@@ -1,8 +1,8 @@
 {
   "bio": [
-    "I'm Gaurav Kumar, an M.Tech (AI & ML) student at Manav Rachna International Institute of Research and Studies, Faridabad. My research applies machine learning to environmental and medical problems, with a focus on honest evaluation: forecasts that use only the data available at the time, calibrated uncertainty, and leakage-free pipelines.",
-    "My M.Tech dissertation builds a probabilistic forecasting system for stubble-smoke transport from Punjab and Haryana to Delhi-NCR, combining satellite fire detections, weather forecasts and HYSPLIT dispersion modelling. I am also building a CNN vs Vision Transformer benchmark for prostate cancer detection on MRI.",
-    "I have 3 peer-reviewed publications (IEEE and IJRASET) and a CRC Press book chapter on GANs (in press). I'm applying for funded PhD positions. The best way to reach me is by email."
+    "I am an M.Tech student in Computer Science and Engineering (AI & ML) at Manav Rachna International Institute of Research and Studies, Faridabad, supervised by Dr. Kushagra Agrawal.",
+    "My research applies machine learning to environmental problems, with a focus on honest evaluation: forecasts that use only the data available at the time they are issued, calibrated probabilities, and leakage-free pipelines. My dissertation forecasts where and when smoke from crop-residue burning in Punjab and Haryana reaches Delhi-NCR, combining satellite fire detections, numerical weather forecasts and HYSPLIT dispersion modelling.",
+    "I am applying for funded PhD positions. If my interests overlap with your group, I would be glad to hear from you."
   ],
   "education": [
     {
@@ -16,18 +16,6 @@
       "role": "B.E., Computer Science Engineering",
       "org": "Chandigarh University",
       "note": "CGPA: 7.20/10 · Chandigarh, India"
-    },
-    {
-      "period": "2021",
-      "role": "Class XII (Science)",
-      "org": "Kendriya Vidyalaya No. 1, AFS, Gurgaon",
-      "note": "69.2% · First Division · CBSE"
-    },
-    {
-      "period": "2018",
-      "role": "Class X",
-      "org": "Kendriya Vidyalaya No. 1, AFS, Gurgaon",
-      "note": "60.2% · First Division · CBSE"
     }
   ],
   "experience": [
