@@ -40,7 +40,7 @@
     ],
     "ML / DL": [
       "PyTorch",
-      "Hugging Face Transformers & PEFT",
+      "Hugging Face Transformers",
       "scikit-learn",
       "LightGBM",
       "XGBoost",
