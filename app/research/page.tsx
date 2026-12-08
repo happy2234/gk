@@ -30,7 +30,7 @@ export default function ResearchPage() {
           <p className="m-0 mb-1 font-medium" style={{ color: "var(--ink)" }}>
             {thesis.title}
           </p>
-          <p className="m-0 mb-5 text-[14.5px] muted">Supervisor: Dr. Kushagra Agrawal · Manav Rachna, 2025–present</p>
+          <p className="m-0 mb-5 text-[14.5px] muted">Supervisor: Dr. Kushagra Agrawal · Manav Rachna, 2026–present (ongoing)</p>
           {thesis.body && <div className="prose" dangerouslySetInnerHTML={{ __html: renderBody(thesis.body) }} />}
           <p className="mt-2 mb-0 flex flex-wrap gap-2">
             {thesis.tags.map((t) => (
