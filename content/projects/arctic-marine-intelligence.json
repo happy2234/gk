@@ -1,0 +1,16 @@
+{
+  "title": "Arctic Marine Intelligence System",
+  "slug": "arctic-marine-intelligence",
+  "summary": "ML analysis of Arctic climate, sea-ice and fisheries data using Random Forest and XGBoost, interpreted with SHAP.",
+  "tags": [
+    "Python",
+    "XGBoost",
+    "Random Forest",
+    "SHAP"
+  ],
+  "year": 2026,
+  "github": "https://github.com/happy2234/Arctic-Marine-Intelligence-System",
+  "demo": "",
+  "status": "archived",
+  "body": "## Approach\n\nRandom Forest and XGBoost models on Arctic climate, sea-ice and fisheries data, with SHAP feature importance to explain model behaviour, in a reproducible workflow from data processing to evaluation."
+}

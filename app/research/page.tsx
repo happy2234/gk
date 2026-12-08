@@ -6,7 +6,7 @@ import { getCurrently, getResearch } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Research — Gaurav Kumar",
   description:
-    "Research interests and current focus — adversarial robustness, uncertainty estimation, and computer vision.",
+    "Research interests and current focus — environmental forecasting, uncertainty and medical imaging.",
 };
 
 export default function ResearchPage() {

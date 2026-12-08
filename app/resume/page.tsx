@@ -47,7 +47,7 @@ function ResumeIcon({ id }: { id: string }) {
 export const metadata: Metadata = {
   title: "Resume — Gaurav Kumar",
   description:
-    "Resume of Gaurav Kumar — ML Engineer, M.Tech AI/ML student, adversarial robustness researcher.",
+    "Resume of Gaurav Kumar — M.Tech AI/ML student and researcher in environmental forecasting and medical imaging.",
 };
 
 export default function ResumePage() {

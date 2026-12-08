@@ -1,6 +1,6 @@
 {
   "name": "Gaurav Kumar",
-  "tagline": "ML Engineer & AI/ML Researcher",
+  "tagline": "AI/ML Researcher",
   "location": "Gurugram, Haryana, India",
   "phone": "+91 96435 54603",
   "email": "gauravjangra1110@gmail.com",
@@ -29,7 +29,7 @@
     {
       "id": "scholar",
       "label": "Google Scholar",
-      "value": "Gaurav Kumar — 3 publications",
+      "value": "Gaurav Kumar — Google Scholar",
       "href": "https://scholar.google.com/citations?user=YEjNYdMAAAAJ&hl=en",
       "external": true
     },

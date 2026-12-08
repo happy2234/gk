@@ -1,0 +1,17 @@
+{
+  "title": "UAV Piston-Engine Digital Twin (SIH26054)",
+  "slug": "uav-digital-twin",
+  "summary": "Smart India Hackathon 2026 (Team DevZ): LSTM models for remaining-useful-life prediction and fault classification across 150 engine units, with a 3D dashboard.",
+  "tags": [
+    "PyTorch",
+    "LSTM",
+    "FastAPI",
+    "Next.js",
+    "Three.js"
+  ],
+  "year": 2026,
+  "github": "",
+  "demo": "",
+  "status": "active",
+  "body": "## Problem\n\nSmart India Hackathon problem SIH26054 asks for a digital twin of a UAV piston engine that predicts failures before they happen.\n\n## Approach\n\nA PyTorch LSTM predicts remaining useful life and classifies faults across 150 engine units, evaluated with unit-level cross-validation so no engine appears in both training and test data. A FastAPI and PostgreSQL backend serves a Next.js and Three.js dashboard with a 3D engine view, fleet health and mission reports.\n\n## Status\n\nIdea submitted with Team DevZ; result awaited."
+}

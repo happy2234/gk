@@ -6,7 +6,7 @@ import type { Publication } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Publications — Gaurav Kumar",
   description:
-    "Research publications by Gaurav Kumar — IEEE, Taylor & Francis, and IJRASET.",
+    "Research publications by Gaurav Kumar — IEEE, CRC Press, and IJRASET.",
 };
 
 type Tier = {

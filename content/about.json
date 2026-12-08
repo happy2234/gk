@@ -1,16 +1,15 @@
 {
   "bio": [
-    "I'm Gaurav Kumar, an ML Engineer and M.Tech (AI/ML) student at Manav Rachna International Institute of Research and Studies, Faridabad. My research sits at the intersection of adversarial robustness, uncertainty estimation, and computer vision — building ML pipelines that are reliable and interpretable in production settings.",
-    "I've authored 3 peer-reviewed publications in IEEE and IJRASET venues, and a book chapter published by Taylor & Francis. I've contributed to open-source projects through the Ubuntu LoCo Team and GirlScript Summer of Code.",
-    "I'm actively looking for research collaborations and ML engineering internships where I can work on production-grade systems. The best way to reach me is by email."
+    "I'm Gaurav Kumar, an M.Tech (AI & ML) student at Manav Rachna International Institute of Research and Studies, Faridabad. My research applies machine learning to environmental and medical problems, with a focus on honest evaluation: forecasts that use only the data available at the time, calibrated uncertainty, and leakage-free pipelines.",
+    "My M.Tech dissertation builds a probabilistic forecasting system for stubble-smoke transport from Punjab and Haryana to Delhi-NCR, combining satellite fire detections, weather forecasts and HYSPLIT dispersion modelling. I am also building a CNN vs Vision Transformer benchmark for prostate cancer detection on MRI.",
+    "I have 3 peer-reviewed publications (IEEE and IJRASET) and a CRC Press book chapter on GANs (in press). I'm applying for funded PhD positions. The best way to reach me is by email."
   ],
-
   "education": [
     {
       "period": "Aug 2025 – Present",
       "role": "M.Tech, Computer Science Engineering (AI/ML)",
       "org": "Manav Rachna International Institute of Research and Studies",
-      "note": "CGPA: 7.49/10 (1st Year) · Faridabad, India"
+      "note": "CGPA: 7.41/10 (Semesters I–II) · Faridabad, India"
     },
     {
       "period": "Aug 2021 – Jun 2025",
@@ -31,7 +30,6 @@
       "note": "60.2% · First Division · CBSE"
     }
   ],
-
   "experience": [
     {
       "period": "2023 – 2025",
@@ -46,9 +44,34 @@
       "note": "Implemented feature modules for an open-source audio processing project; reviewed peer pull requests under mentorship. (Remote)"
     }
   ],
-
   "skills": {
-    "Languages": ["Python"],
-    "Environment": ["Miniconda", "Linux"]
+    "Languages": [
+      "Python",
+      "C++",
+      "SQL"
+    ],
+    "ML / DL": [
+      "PyTorch",
+      "Hugging Face Transformers & PEFT",
+      "scikit-learn",
+      "LightGBM",
+      "XGBoost",
+      "SHAP"
+    ],
+    "Atmospheric data": [
+      "HYSPLIT",
+      "GFS",
+      "ERA5",
+      "NASA FIRMS",
+      "TROPOMI"
+    ],
+    "Tools": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CUDA",
+      "MLflow",
+      "FastAPI"
+    ]
   }
 }

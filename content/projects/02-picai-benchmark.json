@@ -1,0 +1,16 @@
+{
+  "title": "CNN vs ViT vs Hybrid Benchmark for Prostate Cancer Detection on MRI",
+  "slug": "picai-benchmark",
+  "summary": "Reproducible benchmark of CNN, Vision Transformer and hybrid architectures for clinically significant prostate cancer detection on the PI-CAI MRI dataset.",
+  "tags": [
+    "PyTorch",
+    "Medical Imaging",
+    "Vision Transformers",
+    "PI-CAI"
+  ],
+  "year": 2026,
+  "github": "https://github.com/happy2234/picai-cnn-vit-hybrid-benchmark",
+  "demo": "",
+  "status": "active",
+  "body": "## Problem\n\nCNNs, Vision Transformers and hybrid models are often compared under different data splits and training setups, which makes fair comparison for prostate MRI hard.\n\n## Approach\n\nA single reproducible pipeline that trains and evaluates the three model families on the PI-CAI biparametric MRI dataset under identical conditions, running on cloud GPUs (Kaggle, Colab, Modal).\n\n## Status\n\nIn progress with Dr. Kushagra Agrawal; the implementation feeds the results and discussion of a manuscript in preparation."
+}

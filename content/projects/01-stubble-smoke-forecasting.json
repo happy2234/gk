@@ -1,0 +1,17 @@
+{
+  "title": "Forecasting Stubble-Smoke Transport to Delhi-NCR",
+  "slug": "stubble-smoke-forecasting",
+  "summary": "M.Tech dissertation: probabilistic 6–48 h forecasts of smoke arrival over Delhi-NCR from satellite fire detections, weather forecasts and a HYSPLIT dispersion ensemble.",
+  "tags": [
+    "HYSPLIT",
+    "NASA FIRMS",
+    "GFS",
+    "Forecast Verification",
+    "Python"
+  ],
+  "year": 2026,
+  "github": "",
+  "demo": "",
+  "status": "active",
+  "body": "## Problem\n\nEvery October–November, smoke from crop-residue burning in Punjab and Haryana adds to Delhi-NCR's air pollution. Existing systems forecast total PM2.5, but not where in NCR the smoke will go or when it will arrive.\n\n## Approach\n\nA forecasting system that uses only data available at forecast time: NASA FIRMS fire detections (VIIRS 375 m, MODIS), archived GFS 0.25° forecasts and a HYSPLIT dispersion ensemble varying fire timing, release height and random seed. It predicts smoke-presence probability, arrival window, relative exposure and uncertainty at 6–48 h lead times. Seasons 2021–2023 are used for development and 2024–2025 are held out as a frozen test.\n\n## Evaluation\n\nForecasts are verified against CPCB PM2.5 and CO stations, the Aakash sensor network and TROPOMI CO, and compared with climatology, persistence, wind-direction and trajectory-only baselines using Brier skill, POD/FAR/CSI, reliability diagrams and fractions skill score.\n\n## Status\n\nPhase I is complete (case studies for November 2021 and 2022, and sensitivity tests on burn timing and release height). Phase II will test ML calibration of the ensemble against a pure ML classifier, with SHAP analysis."
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Generative Adversarial Networks (GANs): Theory and Implementation",
+  "authors": [
+    "Ginni Arora",
+    "Gaurav Kumar",
+    "et al."
+  ],
+  "venue": "Chapter 5 in Generative Artificial Intelligence: Architectures and Applications in Computational Intelligence (Eds. S. Rawat, G. Shukla, S. Singh, A. K. Shukla), CRC Press · ISBN 978-1-041-34299-1",
+  "year": 2027,
+  "status": "accepted",
+  "pdfLink": "https://www.routledge.com/Generative-Artificial-Intelligence-Architectures-and-Applications-in-Computational-Intelligence/Rawat-Shukla-Singh-Shukla/p/book/9781041342991",
+  "abstract": "This chapter covers Generative Adversarial Networks (GANs): their theoretical foundations, architectural variants and practical implementation, including training dynamics, mode collapse, and applications in image synthesis and data augmentation."
+}

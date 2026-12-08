@@ -14,9 +14,9 @@ import {
 } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Gaurav Kumar — ML Engineer & AI/ML Researcher",
+  title: "Gaurav Kumar — AI/ML Researcher",
   description:
-    "ML Engineer and M.Tech AI/ML student. Working on adversarial robustness, uncertainty estimation, and computer vision. Author of 3 IEEE/IJRASET publications and 1 Taylor & Francis book chapter.",
+    "M.Tech AI/ML student working on probabilistic forecasting of stubble-smoke transport over Delhi-NCR and deep learning for medical imaging. Author of 3 IEEE/IJRASET publications and a CRC Press book chapter.",
 };
 
 // Content is now sourced from content/resume.json — edit that file to update
@@ -82,19 +82,20 @@ export default function HomePage() {
               className="text-[2.5rem] font-bold text-gray-900 dark:text-gray-100 leading-tight mb-4"
               style={{ letterSpacing: "-0.02em" }}
             >
-              ML Engineer &amp; AI/ML researcher.
+              AI/ML researcher.
             </h1>
             <p className="text-[17px] text-gray-700 dark:text-gray-300 leading-relaxed max-w-[60ch] mb-0">
-              M.Tech student at Manav Rachna, working on adversarial robustness,
-              uncertainty estimation, and computer vision. Author of{" "}
+              M.Tech student at Manav Rachna, working on probabilistic forecasting of
+              stubble-smoke transport over Delhi-NCR and deep learning for medical
+              imaging. Author of{" "}
               <span className="font-medium text-gray-900 dark:text-gray-100">
                 3 IEEE/IJRASET publications
               </span>{" "}
               and a{" "}
               <span className="font-medium text-gray-900 dark:text-gray-100">
-                Taylor &amp; Francis book chapter on GANs
+                CRC Press book chapter on GANs (in press)
               </span>
-              . Open to research collaborations and internships.
+              . Applying for funded PhD positions.
             </p>
           </div>
         </div>

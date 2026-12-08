@@ -5,7 +5,7 @@ import type { AboutTimeline } from "@/lib/content";
 export const metadata: Metadata = {
   title: "About — Gaurav Kumar",
   description:
-    "ML Engineer pursuing M.Tech in AI/ML. Working on adversarial robustness, uncertainty estimation, and computer vision. Author of 3 IEEE/IJRASET publications.",
+    "M.Tech AI/ML student working on environmental forecasting and medical imaging. Author of 3 IEEE/IJRASET publications.",
 };
 
 // Reusable timeline list — used for both Education and Experience

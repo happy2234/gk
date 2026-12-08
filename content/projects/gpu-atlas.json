@@ -1,0 +1,15 @@
+{
+  "title": "GPU Atlas",
+  "slug": "gpu-atlas",
+  "summary": "Public reference site for NVIDIA, AMD, Intel and Apple GPUs, with a VRAM estimator for running LLMs and price rankings that label every price source.",
+  "tags": [
+    "Web",
+    "GPUs",
+    "LLMs"
+  ],
+  "year": 2026,
+  "github": "",
+  "demo": "https://gpuatlas.in",
+  "status": "archived",
+  "body": "## What it is\n\nA reference site comparing GPUs across vendors, with a tool that estimates the VRAM needed to run named LLMs and price rankings that state whether each price is an official launch price or a retail listing."
+}
