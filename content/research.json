@@ -1,13 +1,13 @@
 {
-  "statement": "I am interested in machine learning that can be trusted when it is used: forecasts that rely only on information available when they are issued, probabilities that are calibrated, and evaluations free of data leakage.\n\nMy M.Tech dissertation forecasts where and when smoke from crop-residue burning in Punjab and Haryana will reach Delhi-NCR, 6 to 48 hours ahead. It combines NASA FIRMS fire detections, archived GFS weather forecasts and a HYSPLIT dispersion ensemble, and verifies the forecasts against ground stations and satellite CO with probabilistic scores and simple baselines. In Phase I, a November 2022 case study placed the modelled smoke peak over Delhi-NCR 3 hours after the observed PM2.5 peak, and sensitivity tests showed that burn timing shifts smoke arrival by about 10 hours, against about 1 hour for release height. Phase II tests whether machine-learning calibration improves on the physics-based ensemble.\n\nIn parallel, I am implementing a benchmark of CNN, Vision Transformer and hybrid models for prostate cancer detection on MRI with my supervisor.\n\nLonger term, I want to work on probabilistic forecasting and uncertainty quantification for environmental and health applications.",
+  "statement": "I am interested in machine learning that can be trusted when it is used: forecasts that rely only on information available when they are issued, probabilities that are calibrated, and evaluations free of data leakage.\n\nMy M.Tech dissertation forecasts where and when smoke from crop-residue burning in Punjab and Haryana will reach Delhi-NCR, 6 to 48 hours ahead. It combines NASA FIRMS fire detections, archived GFS weather forecasts and a HYSPLIT dispersion ensemble, and verifies the forecasts against ground stations and satellite CO with probabilistic scores and simple baselines. In Phase I, a November 2022 case study placed the modelled smoke peak over Delhi-NCR 3 hours after the observed PM2.5 peak, and sensitivity tests showed that burn timing shifts smoke arrival by about 10 hours, against about 1 hour for release height. Phase II tests whether machine-learning calibration improves on the physics-based ensemble.\n\nIn parallel, I am implementing a benchmark of CNN, Vision Transformer and hybrid models for prostate cancer detection on MRI with my supervisor.\n\nLonger term, I want to work on probabilistic forecasting and hybrid physics–ML modelling for environmental and health applications.",
   "interests": [
     {
       "area": "Environmental & atmospheric ML",
       "description": "Forecasting smoke and air-quality impacts by combining satellite data, numerical weather forecasts and dispersion models with machine learning."
     },
     {
-      "area": "Forecast verification & uncertainty",
-      "description": "Calibrated probabilistic forecasts, conformal prediction and honest verification: reliability diagrams, Brier and fractions skill scores, and strong baselines."
+      "area": "Probabilistic forecasting & verification",
+      "description": "Calibrated probabilistic forecasts and honest verification: reliability diagrams, Brier and fractions skill scores, and strong baselines."
     },
     {
       "area": "Medical imaging",
