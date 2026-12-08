@@ -4,7 +4,7 @@ import { getAllPublications, getSiteConfig } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Publications",
-  description: "Publications by Gaurav Kumar: a CRC Press book chapter on GANs and papers at IEEE ISCS, IEEE INNOCOMP and IJRASET.",
+  description: "Publications by Gaurav Kumar: a CRC Press book chapter on GANs and papers at IEEE ISCS and IEEE INNOCOMP.",
 };
 
 export default function PublicationsPage() {
