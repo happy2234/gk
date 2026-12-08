@@ -1,7 +1,7 @@
 {
   "bio": [
     "I am an M.Tech student in Computer Science and Engineering (AI & ML) at Manav Rachna International Institute of Research and Studies, Faridabad, supervised by Dr. Kushagra Agrawal.",
-    "My research applies machine learning to environmental problems, with a focus on honest evaluation: forecasts that use only the data available at the time they are issued, calibrated probabilities, and leakage-free pipelines. My dissertation forecasts where and when smoke from crop-residue burning in Punjab and Haryana reaches Delhi-NCR, combining satellite fire detections, numerical weather forecasts and HYSPLIT dispersion modelling.",
+    "My research applies machine learning to environmental problems, with a focus on honest evaluation: forecasts that use only the data available at the time they are issued, calibrated probabilities, and leakage-free pipelines. My dissertation forecasts where and when smoke from crop-residue burning in Punjab and Haryana reaches Delhi-NCR, combining satellite fire detections, numerical weather forecasts and HYSPLIT dispersion modelling. I am also implementing a CNN vs Vision Transformer benchmark for prostate cancer detection on MRI.",
     "I am applying for funded PhD positions. If my interests overlap with your group, I would be glad to hear from you."
   ],
   "education": [
