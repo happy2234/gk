@@ -6,6 +6,10 @@
       "description": "Forecasting smoke and air-quality impacts by combining satellite data, numerical weather forecasts and dispersion models with machine learning."
     },
     {
+      "area": "Satellite remote sensing for disasters",
+      "description": "Mapping floods from radar (SAR) imagery and linking the results to roads, buildings and population to support recovery."
+    },
+    {
       "area": "Probabilistic forecasting & verification",
       "description": "Calibrated probabilistic forecasts and honest verification: reliability diagrams, Brier and fractions skill scores, and strong baselines."
     },

@@ -14,11 +14,11 @@ const serif = Source_Serif_4({
 
 export const metadata: Metadata = {
   title: {
-    default: "Gaurav Kumar — Machine Learning for Environmental Forecasting",
+    default: "Gaurav Kumar — AI and Satellite Data for Floods and Air Quality",
     template: "%s · Gaurav Kumar",
   },
   description:
-    "Gaurav Kumar, M.Tech (AI & ML) student at Manav Rachna. Research on probabilistic forecasting of stubble-smoke transport over Delhi-NCR. Applying for funded PhD positions.",
+    "Gaurav Kumar, M.Tech (AI & ML) student at Manav Rachna. Research on machine learning and satellite data for floods and air quality. Applying for funded PhD positions.",
   metadataBase: new URL("https://gkumar-research.vercel.app"),
   openGraph: { type: "website", siteName: "Gaurav Kumar", locale: "en_US" },
   robots: { index: true, follow: true },

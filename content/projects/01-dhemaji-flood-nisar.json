@@ -1,0 +1,18 @@
+{
+  "title": "Dhemaji Flood Observatory",
+  "slug": "dhemaji-flood-nisar",
+  "summary": "NASA Space Apps 2026 (Team AsaneCrown): maps the 2026 monsoon floods in Dhemaji, Assam from NASA–ISRO NISAR radar and turns them into a ranked recovery plan.",
+  "tags": [
+    "NISAR",
+    "SAR",
+    "GIS",
+    "FastAPI",
+    "React",
+    "Python"
+  ],
+  "year": 2026,
+  "github": "https://github.com/happy2234/dhemaji-flood-nisar",
+  "demo": "https://floodrecovery.earth",
+  "status": "active",
+  "body": "## Problem\n\nAfter a flood, responders need to know where the water is, what is cut off and what to repair first, often while clouds block ordinary satellite images. Radar can see through cloud and at night.\n\n## Approach\n\nA web application built by Team AsaneCrown for the NASA Space Apps Challenge 2026. It compares NASA–ISRO NISAR L-band radar scenes from different dates, using speckle filtering, a backscatter threshold and change detection to separate new water from permanent rivers and lakes. The water mask is overlaid on OpenStreetMap roads, buildings and facilities and on WorldPop population data. A transparent weighted score then ranks each affected asset and suggests a recovery route.\n\n## Results\n\nFor the Simen–Jonai river belt (about 1,984 km²), comparing 3 July 2026 with a dry reference scene from 19 October 2026 flagged 266.2 km² of candidate new water. The mask touched 116 mapped buildings and 84 road segments.\n\n## Limitations\n\nThese are screening results and have not been checked against field surveys or official flood maps. The method can miss water under dense vegetation and in built-up areas, and OpenStreetMap coverage in the area is incomplete.\n\n## Status\n\nSubmitted in November 2026. The project was not selected, but the map is live and the code is public."
+}
