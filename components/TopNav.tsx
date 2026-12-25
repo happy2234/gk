@@ -16,7 +16,7 @@ export default function TopNav() {
   const pathname = usePathname();
   return (
     <div className="flex items-center justify-between border-b" style={{ borderColor: "var(--rule)" }}>
-      <nav aria-label="Main navigation" className="overflow-x-auto">
+      <nav aria-label="Main navigation" className="overflow-x-auto overflow-y-hidden">
         <ul className="list-none m-0 p-0 flex gap-3 sm:gap-6 text-[14px] sm:text-[15px]">
           {LINKS.map(({ href, label }) => {
             const active = href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/");

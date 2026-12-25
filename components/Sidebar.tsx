@@ -37,7 +37,7 @@ export default function Sidebar() {
             width={176}
             height={176}
             priority
-            className="w-24 h-24 lg:w-44 lg:h-44 rounded-full object-cover border"
+            className="w-24 h-24 lg:w-44 lg:h-44 rounded-full object-cover object-top border"
             style={{ borderColor: "var(--rule)" }}
           />
         </Link>
